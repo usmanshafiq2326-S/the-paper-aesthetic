@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO PRIMARY META TAGS -->
+<title>The Paper Aesthetic | Premium Stationery & Aesthetic Planners Pakistan</title>
+<meta name="title" content="The Paper Aesthetic | Premium Stationery & Aesthetic Planners Pakistan">
+<meta name="description" content="Shop aesthetic stationery, journals, highlighters, cute pens, and office desk accessories in Pakistan. Fast delivery in Karachi, Lahore, Islamabad & cash on delivery available.">
+<meta name="keywords" content="aesthetic stationery pakistan, buy journals online, aesthetic pens, cute sticky notes, notebooks pakistan, stationery shop karachi, paper aesthetic">
+<meta name="robots" content="index, follow">
+<meta name="language" content="English">
+<meta name="author" content="The Paper Aesthetic">
+
+<!-- OPEN GRAPH / FACEBOOK / WHATSAPP META TAGS -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.thepaperaesthetic.pk/">
+<meta property="og:title" content="The Paper Aesthetic | Premium Stationery & Desk Tools">
+<meta property="og:description" content="Organize your thoughts in style with premium journals, aesthetic notebooks, highlighters, and cute desk tools. Cash on Delivery across Pakistan.">
+<meta property="og:image" content="logo.jpg">
+
+<!-- SCHEMA MARKUP FOR GOOGLE SEO -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "StationeryStore",
+  "name": "The Paper Aesthetic",
+  "image": "logo.jpg",
+  "description": "Premium aesthetic stationery, cute pens, planners, and desk tools online in Pakistan.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Karachi",
+    "addressCountry": "PK"
+  },
+  "telephone": "+923332995575",
+  "priceRange": "PKR 50 - PKR 1200"
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-main: #f9f8f3;
+  --primary-warm: #a3b899; /* Logo Sage Green */
+  --primary-hover: #8ba281;
+  --accent-olive: #78906f;
+  --dark-slate: #1c2826;
+  --mid-gray: #64748b;
+  --border-light: #d8e2dc;
+  --white: #ffffff;
+  --card-shadow: 0 10px 30px rgba(28,40,38,0.06);
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--bg-main); color: var(--dark-slate); overflow-x: hidden; }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-main); }
+::-webkit-scrollbar-thumb { background: var(--primary-warm); border-radius: 3px; }
+
+/* FIXED SIDE SOCIAL BAR */
+.social-side-bar {
+  position: fixed;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.social-side-bar a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  background: var(--dark-slate);
+  color: var(--white);
+  text-decoration: none;
+  border-radius: 0 8px 8px 0;
+  transition: all 0.3s ease;
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.15);
+}
+.social-side-bar a:hover {
+  width: 52px;
+  background: var(--primary-warm);
+}
+.social-side-bar svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+/* NAV - UPDATED WITH LOGO SAGE GREEN */
+nav {
+  position: sticky; top: 0; z-index: 200;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 6%; background: #a3b899;
+  backdrop-filter: blur(10px); border-bottom: 1px solid var(--border-light);
+}
+.logo-container { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.logo-img { height: 48px; width: 48px; border-radius: 50%; object-fit: cover; }
+.logo { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; letter-spacing: 1px; color: #ffffff; text-decoration: none; }
+.nav-links { display: flex; gap: 32px; }
+.nav-links a { font-size: 12px; letter-spacing: 2px; color: #ffffff; text-decoration: none; transition: all .2s; text-transform: uppercase; font-weight: 600; cursor: pointer; }
+.nav-links a:hover, .nav-links a.active { color: var(--dark-slate); }
+.nav-right { display: flex; gap: 16px; align-items: center; }
+.nav-icon-btn { background: none; border: none; cursor: pointer; position: relative; color: #ffffff; transition: color .2s; padding: 4px; }
+.nav-icon-btn:hover { color: var(--dark-slate); }
+.nav-icon-btn svg { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.8; display: block; }
+.cart-count { position: absolute; top: -6px; right: -6px; background: var(--dark-slate); color: var(--white); font-size: 9px; width: 17px; height: 17px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+.menu-toggle { display: none; background: none; border: none; font-size: 24px; color: #ffffff; cursor: pointer; }
+
+/* PAGE CONTAINERS */
+.page-view { display: none; }
+.page-view.active-page { display: block; }
+
+/* HERO */
+.hero { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 70px 20px 50px; background: var(--bg-main); }
+.hero-subtitle { font-size: 11px; letter-spacing: 4px; color: var(--accent-olive); text-transform: uppercase; margin-bottom: 14px; font-weight: 700; }
+.hero-title { font-family: 'Playfair Display', serif; font-size: 50px; font-weight: 500; color: var(--dark-slate); margin-bottom: 18px; line-height: 1.2; }
+.hero-title em { font-style: italic; color: var(--primary-warm); }
+.hero-desc { font-size: 15px; color: var(--mid-gray); max-width: 540px; line-height: 1.8; margin-bottom: 30px; }
+
+/* EXPLORE COLLECTION BUTTON - UPDATED WITH LOGO COLOR */
+.hero-btn { display: inline-block; background: #a3b899; color: var(--white); padding: 14px 36px; font-size: 11px; letter-spacing: 3px; text-decoration: none; transition: all .3s; text-transform: uppercase; border-radius: 3px; font-weight: 600; cursor: pointer; border: none; }
+.hero-btn:hover { background: #8ba281; transform: translateY(-2px); }
+
+/* TICKER */
+.ticker { background: var(--dark-slate); overflow: hidden; padding: 10px 0; white-space: nowrap; }
+.ticker-track { display: inline-flex; animation: ticker 25s linear infinite; }
+.ticker-track span { font-size: 11px; letter-spacing: 3px; color: var(--white); padding: 0 35px; text-transform: uppercase; font-weight: 600; }
+.ticker-track span::after { content: "•"; margin-left: 35px; color: var(--primary-warm); }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* SECTION COMMON */
+.section { padding: 60px 6%; }
+.sec-head { text-align: center; margin-bottom: 45px; }
+.sec-label { font-size: 10px; letter-spacing: 4px; color: var(--primary-warm); margin-bottom: 8px; text-transform: uppercase; font-weight: 700; }
+.sec-title { font-family: 'Playfair Display', serif; font-size: 36px; font-weight: 500; color: var(--dark-slate); }
+
+/* PRODUCTS */
+.pgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 28px; }
+.pcard { background: var(--white); border: 1px solid var(--border-light); padding: 16px; border-radius: 10px; transition: transform .3s, box-shadow .3s; display: flex; flex-direction: column; box-shadow: var(--card-shadow); }
+.pcard:hover { transform: translateY(-5px); box-shadow: 0 15px 35px rgba(0,0,0,.08); }
+.pcard-img-wrap { aspect-ratio: 1/1; background: var(--bg-main); border-radius: 8px; overflow: hidden; margin-bottom: 14px; position: relative; cursor: pointer; }
+.pcard-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+.pcard-img-wrap:hover img { transform: scale(1.05); }
+.pcard-img-wrap::after { content: '🔍 View Details'; position: absolute; bottom: 10px; right: 10px; background: rgba(28,40,38,0.85); color: #fff; font-size: 10px; padding: 5px 10px; border-radius: 4px; opacity: 0; transition: opacity .2s; }
+.pcard-img-wrap:hover::after { opacity: 1; }
+.pcard-name { font-size: 15px; font-weight: 600; color: var(--dark-slate); margin-bottom: 4px; }
+.pcard-desc { font-size: 12px; color: var(--mid-gray); margin-bottom: 6px; line-height: 1.4; }
+.pcard-size { font-size: 11px; font-weight: 600; color: var(--accent-olive); margin-bottom: 12px; }
+.pcard-price-row { display: flex; justify-content: space-between; align-items: center; margin-top: auto; }
+.pcard-price { font-size: 16px; font-weight: 700; color: var(--dark-slate); }
+.add-cart-btn { background: var(--primary-warm); color: var(--white); border: none; padding: 10px 18px; border-radius: 5px; cursor: pointer; font-size: 11px; letter-spacing: 1px; transition: background .2s; font-weight: 600; }
+.add-cart-btn:hover { background: var(--primary-hover); }
+.add-cart-btn.out-of-stock { background: #cbd5e1; cursor: not-allowed; }
+
+/* ABOUT & CONTACT PAGES */
+.page-hero { background: var(--white); border-bottom: 1px solid var(--border-light); text-align: center; padding: 50px 20px; }
+.about-card { background: var(--white); border: 1px solid var(--border-light); padding: 30px; border-radius: 10px; box-shadow: var(--card-shadow); margin-bottom: 24px; text-align: center; }
+.about-card h3 { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--dark-slate); margin-bottom: 12px; }
+.about-card p { font-size: 14px; line-height: 1.8; color: var(--mid-gray); }
+
+.contact-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 40px; }
+.info-box { background: var(--white); border: 1px solid var(--border-light); padding: 32px; border-radius: 10px; box-shadow: var(--card-shadow); }
+.info-item { display: flex; gap: 16px; margin-bottom: 24px; }
+.info-item:last-child { margin-bottom: 0; }
+.info-icon { width: 44px; height: 44px; background: rgba(163, 184, 153, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary-warm); font-weight: 700; flex-shrink: 0; }
+.info-text h4 { font-size: 16px; color: var(--dark-slate); margin-bottom: 4px; }
+.info-text p { font-size: 13px; color: var(--mid-gray); line-height: 1.6; }
+
+.contact-form-card { background: var(--white); border: 1px solid var(--border-light); padding: 32px; border-radius: 10px; box-shadow: var(--card-shadow); }
+.form-group { margin-bottom: 18px; }
+.form-group label { display: block; font-size: 11px; letter-spacing: 1px; color: var(--mid-gray); margin-bottom: 6px; text-transform: uppercase; font-weight: 600; }
+.form-group input, .form-group textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--border-light); border-radius: 5px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; background: var(--bg-main); }
+.form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--primary-warm); background: var(--white); }
+
+/* LIGHTBOX */
+.lightbox { position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 1000; display: none; align-items: center; justify-content: center; padding: 20px; opacity: 0; transition: opacity .3s ease; }
+.lightbox.open { display: flex; opacity: 1; }
+.lightbox-img { max-width: 90%; max-height: 85vh; border-radius: 8px; object-fit: contain; }
+.lightbox-close { position: absolute; top: 20px; right: 25px; color: #fff; font-size: 36px; cursor: pointer; background: none; border: none; }
+
+/* CART & CHECKOUT DRAWER */
+.cart-overlay { position: fixed; inset: 0; background: rgba(28,40,38,.4); z-index: 500; opacity: 0; pointer-events: none; transition: opacity .3s; }
+.cart-overlay.open { opacity: 1; pointer-events: all; }
+.cart-drawer { position: fixed; top: 0; right: -420px; width: 420px; height: 100vh; background: var(--white); z-index: 501; transition: right .35s ease; display: flex; flex-direction: column; }
+.cart-drawer.open { right: 0; }
+.cart-header { display: flex; justify-content: space-between; align-items: center; padding: 24px; border-bottom: 1px solid var(--border-light); }
+.cart-header h3 { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--dark-slate); }
+.cart-close { background: none; border: none; cursor: pointer; color: var(--mid-gray); font-size: 24px; }
+.cart-items { flex: 1; overflow-y: auto; padding: 24px; }
+
+/* CART ITEM */
+.cart-item { display: flex; gap: 14px; padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--border-light); align-items: center; }
+.cart-item-img { width: 60px; height: 60px; border-radius: 6px; object-fit: cover; border: 1px solid var(--border-light); }
+.cart-item-info { flex: 1; }
+.cart-item-name { font-size: 14px; font-weight: 600; color: var(--dark-slate); }
+.cart-item-price { font-size: 13px; color: var(--primary-warm); margin-top: 4px; font-weight: 700; }
+
+.cart-footer { padding: 24px; border-top: 1px solid var(--border-light); }
+.cart-summary-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font-size: 14px; color: var(--mid-gray); }
+.cart-summary-row.total { font-size: 17px; color: var(--dark-slate); font-weight: 700; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border-light); }
+.checkout-btn { width: 100%; background: var(--dark-slate); color: var(--white); border: none; padding: 14px; font-size: 12px; letter-spacing: 2px; cursor: pointer; text-transform: uppercase; transition: background .2s; border-radius: 5px; font-weight: 700; margin-top: 14px; }
+.checkout-btn:hover { background: var(--primary-warm); }
+
+.min-order-note { font-size: 11px; color: #e11d48; text-align: center; margin-top: 8px; font-weight: 600; display: none; }
+
+/* CHECKOUT MODAL */
+.popup-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 600; display: none; align-items: center; justify-content: center; padding: 20px; }
+.popup-modal.open { display: flex; }
+.popup-box { background: var(--white); width: 100%; max-width: 480px; border-radius: 10px; padding: 32px; position: relative; max-height: 90vh; overflow-y: auto; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+.popup-box h3 { font-family: 'Playfair Display', serif; font-size: 24px; margin-bottom: 20px; color: var(--dark-slate); }
+.popup-close { position: absolute; top: 20px; right: 20px; background: none; border: none; font-size: 24px; cursor: pointer; color: var(--mid-gray); }
+
+.submit-btn { width: 100%; background: var(--primary-warm); color: white; border: none; padding: 14px; font-size: 12px; letter-spacing: 2px; font-weight: 700; cursor: pointer; border-radius: 5px; margin-top: 10px; text-transform: uppercase; transition: background .2s; }
+.submit-btn:hover { background: var(--primary-hover); }
+
+/* ORDER SUCCESS MESSAGE */
+.order-success-view { text-align: center; padding: 20px 0; }
+.order-success-view h4 { font-family: 'Playfair Display', serif; font-size: 22px; color: var(--dark-slate); margin-bottom: 10px; }
+.order-success-view p { font-size: 14px; color: var(--mid-gray); line-height: 1.6; }
+
+/* FOOTER - UPDATED WITH LOGO COLOR */
+footer { background: #a3b899; color: var(--white); padding: 50px 6% 25px; margin-top: 50px; }
+.footer-top { display: flex; justify-content: space-between; margin-bottom: 30px; flex-wrap: wrap; gap: 30px; }
+.footer-logo { font-family: 'Playfair Display', serif; font-size: 22px; margin-bottom: 10px; }
+.footer-desc { font-size: 13px; color: #ffffff; max-width: 320px; line-height: 1.6; }
+.footer-links { display: flex; gap: 20px; }
+.footer-links a { color: #ffffff; text-decoration: none; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; }
+.footer-links a:hover { color: var(--dark-slate); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,.3); padding-top: 20px; text-align: center; font-size: 12px; color: #ffffff; }
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .menu-toggle { display: block; }
+  .nav-links { position: absolute; top: 100%; left: 0; width: 100%; background: #a3b899; flex-direction: column; padding: 20px; gap: 16px; border-bottom: 1px solid var(--border-light); display: none; }
+  .nav-links.active { display: flex; }
+  .hero-title { font-size: 38px; }
+  .sec-title { font-size: 28px; }
+  .cart-drawer { width: 100%; right: -100%; }
+  .contact-layout { grid-template-columns: 1fr; gap: 24px; }
+  .section { padding: 50px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- SIDE SOCIAL MEDIA ICONS -->
+<div class="social-side-bar">
+  <a href="https://www.instagram.com/thepaperaesthetic.pk?utm_source=qr&igsi=MTc5aGxkczBndGFzYw==" target="_blank" title="Follow us on Instagram">
+    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+  </a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="logo-container" onclick="switchPage('homePage')">
+    <img src="logo.jpg" alt="The Paper Aesthetic Logo" class="logo-img">
+    <div class="logo">The Paper Aesthetic</div>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+  <div class="nav-links" id="navLinks">
+    <a onclick="switchPage('homePage')" id="nav-home" class="active">Shop</a>
+    <a onclick="switchPage('aboutPage')" id="nav-about">About Us</a>
+    <a onclick="switchPage('contactPage')" id="nav-contact">Contact Us</a>
+  </div>
+  <div class="nav-right">
+    <button class="nav-icon-btn" id="cartBtn" title="Cart" aria-label="View Shopping Cart">
+      <svg viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- ================= PAGE 1: HOME / SHOP PAGE ================= -->
+<main id="homePage" class="page-view active-page">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-subtitle">Your Pinterest Board, Brought to Life ✨</div>
+    <h1 class="hero-title">Pretty Stationery For Pretty <em> Plans</em></h1>
+    <p class="hero-desc">Welcome to The Paper Aesthetic—your little corner for beautiful pens, cute stationery, and aesthetic desk essentials. We believe that everyday things should be just as pretty as they are practical. ✨</p>
+    <a href="#products" class="hero-btn">Explore Collection</a>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker-track">
+      <span>Minimum Order 500</span>
+      <span>Deliveries All Over Pakistan</span>
+      <span>Easy Online Checkout</span>
+      <span>Minimum Order 500</span>
+      <span>Deliveries All Over Pakistan</span>
+      <span>Easy Online Checkout</span>
+      <span>Minimum Order 500</span>
+      <span>Deliveries All Over Pakistan</span>
+      <span>Easy Online Checkout</span>
+      <span>Minimum Order 500</span>
+      <span>Deliveries All Over Pakistan</span>
+      <span>Easy Online Checkout</span>
+    </div>
+  </div>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="section" id="products">
+    <div class="sec-head">
+      <div class="sec-label">Our Collection</div>
+      <h2 class="sec-title">Stationery Essentials</h2>
+    </div>
+    <div class="pgrid" id="productGrid"></div>
+  </section>
+</main>
+
+<!-- ================= PAGE 2: ABOUT US PAGE ================= -->
+<div id="aboutPage" class="page-view">
+  <div class="page-hero">
+    <div class="sec-label">Our Story & Ethos</div>
+    <h1 class="sec-title" style="font-size:42px;">About Us</h1>
+  </div>
+  <section class="section" style="max-width: 900px; margin: 0 auto;">
+    <div class="about-card">
+      <p>Your Pinterest Board, Brought to Life ✨
+
+Welcome to The Paper Aesthetic—your little corner for beautiful pens, cute stationery, and aesthetic desk essentials. We believe that everyday things should be just as pretty as they are practical.
+
+
+Pretty, Practical & Perfect for You 🎀
+
+Carefully chosen with aesthetics and everyday use in mind, our collection brings you the stationery you've been saving on Pinterest—now available in Pakistan
+</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>🚚 Delivery Across Pakistan</h3>
+        <p>From Karachi to Islamabad, we safely deliver our curated products right to your doorstep with trusted local cash-on-delivery services.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= PAGE 3: CONTACT US PAGE ================= -->
+<div id="contactPage" class="page-view">
+  <div class="page-hero">
+    <div class="sec-label">We're Here To Help</div>
+    <h1 class="sec-title" style="font-size:42px;">Contact Us</h1>
+  </div>
+  <section class="section" style="max-width: 1100px; margin: 0 auto;">
+    <div class="contact-layout">
+      <!-- INFO LEFT SIDE -->
+      <div class="info-box">
+        <h3 style="font-family:'Playfair Display',serif; font-size: 24px; margin-bottom: 24px;">Get In Touch</h3>
+
+        <div class="info-item">
+          <div class="info-icon">📧</div>
+          <div class="info-text">
+            <h4>Email Support</h4>
+            <p>aestheticpaper19@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📱</div>
+          <div class="info-text">
+            <h4>Whatsapp Support </h4>
+            <p>+92 333 2995575</p>
+            <p>Available Mon - Sat (10:00 AM - 8:00 PM)</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <div class="info-icon">📍</div>
+          <div class="info-text">
+            <h4>Location</h4>
+            <p>Karachi, Pakistan (Nationwide Delivery Available)</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM RIGHT SIDE -->
+      <div class="contact-form-card">
+        <h3 style="font-family:'Playfair Display',serif; font-size: 24px; margin-bottom: 20px;">Send Us A Message</h3>
+        <form id="queryForm" action="https://formspree.io/f/mljejqre" method="POST">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" name="name" id="fullName" required placeholder="Enter your full name">
+          </div>
+          <div class="form-group">
+            <label for="contactInfo">Phone or Email</label>
+            <input type="text" name="contact" id="contactInfo" required placeholder="Enter contact info">
+          </div>
+          <div class="form-group">
+            <label for="queryMsg">Message / Inquiry</label>
+            <textarea name="message" id="queryMsg" rows="4" required placeholder="How can we help you?"></textarea>
+          </div>
+          <button type="submit" class="hero-btn" style="width: 100%;">Submit Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- IMAGE LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close Lightbox">&times;</button>
+  <img src="" alt="Zoomed View" class="lightbox-img" id="lightboxImg">
+</div>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>YOUR CART</h3>
+    <button class="cart-close" id="cartClose" aria-label="Close Cart">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-summary-row">
+      <span>Subtotal:</span>
+      <span id="cartSubtotal">Rs. 0</span>
+    </div>
+    <div class="cart-summary-row">
+      <span>Delivery Charges:</span>
+      <span id="cartDelivery">Rs. 250</span>
+    </div>
+    <div class="cart-summary-row total">
+      <span>Total Amount:</span>
+      <strong id="cartTotal">Rs. 250</strong>
+    </div>
+    <p class="min-order-note" id="minOrderNote">⚠️ Minimum order amount must be Rs. 500</p>
+    <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="popup-modal" id="checkoutModal">
+  <div class="popup-box">
+    <button class="popup-close" id="closeCheckout" aria-label="Close Checkout">&times;</button>
+    <div id="modalContent">
+      <h3>Complete Your Order</h3>
+      <form id="orderForm">
+        <div class="form-group">
+          <label for="custName">Full Name</label>
+          <input type="text" id="custName" required placeholder="e.g. Ayesha Khan">
+        </div>
+        <div class="form-group">
+          <label for="custPhone">Phone Number</label>
+          <input type="tel" id="custPhone" required placeholder="e.g. 0300 1234567">
+        </div>
+        <div class="form-group">
+          <label for="custCity">City</label>
+          <input type="text" id="custCity" required placeholder="e.g. Lahore">
+        </div>
+        <div class="form-group">
+          <label for="custAddress">Full Shipping Address</label>
+          <textarea id="custAddress" rows="3" required placeholder="House #, Street #, Sector..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn" id="submitOrderBtn">
+          Place Order
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <div class="footer-logo">The Paper Aesthetic</div>
+      <p class="footer-desc">Curated stationery for students, planners, and creators across Pakistan.</p>
+    </div>
+    <div class="footer-links">
+      <a onclick="switchPage('homePage')">Shop</a>
+      <a onclick="switchPage('aboutPage')">About Us</a>
+      <a onclick="switchPage('contactPage')">Contact Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 The Paper Aesthetic. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<script>
+const DELIVERY_CHARGES = 250;
+const MIN_ORDER_AMOUNT = 500;
+
+// PRODUCTS CATALOGUE WITH SIZES, DESCRIPTIONS & STOCK STATUS
+const PRODUCTS = [
+  { id: 3, name: "Pink Bow Pen (Pack of 2)", price: 300, image: "5.jpg", size: "14.5 cm", desc: "Cute bow gel pens smooth writing experience.", inStock: true },
+  { id: 4, name: "Transparent sticky note", price: 60, image: "7.jpg", size: "4.1 cm", desc: "Waterproof clear sticky notes for easy annotation.", inStock: true },
+  { id: 6, name: "Blossom pen", price: 160, image: "9.jpg", size: "14.5 cm", desc: "Aesthetic floral top black ink gel pen.", inStock: true },
+  { id: 7, name: "Transparent ruler", price: 250, image: "13.jpeg", size: "16 cm", desc: "Clear acrylic durable straight scale ruler.", inStock: true },
+  { id: 8, name: "Transparent ruler", price: 250, image: "14.jpeg", size: "16 cm", desc: "Clear acrylic scale for precise measurements.", inStock: true },
+  { id: 88, name: "Transparent ruler", price: 250, image: "555.jpeg", size: "16 cm", desc: "Aesthetic clear transparent desk scale.", inStock: true },
+  { id: 9, name: "Transparent ruler", price: 250, image: "15.jpeg", size: "16 cm", desc: "Minimalist transparent scale ruler.", inStock: true },
+  { id: 10, name: "Cactus pen holder", price: 1200, image: "18.jpeg", size: "11.5 cm", desc: "Cute desk cactus organizer for pens & brushes.", inStock: true },
+  { id: 12, name: "Bread eraser (Pack of 4)", price: 370, image: "22.jpeg", size: "2.9cm x 3.6cm", desc: "Aesthetic food shaped clean soft erasers.", inStock: true },
+  { id: 13, name: "Heart pencil (Pack of 5)", price: 450, image: "25.jpeg", size: "10 cm", desc: "Stackable heart shaped graphite pencil.", inStock: true },
+  { id: 14, name: "Blue Bow Pen (Pack of 4)", price: 550, image: "26.jpeg", size: "14.5 cm", desc: "Pastel blue bow aesthetic pen pack.", inStock: true },
+  { id: 15, name: "Macaron eraser (Pack of 5)", price: 700, image: "29.jpeg", size: "3 cm", desc: "Cute macaron mini rubber set for desk aesthetics.", inStock: true },
+  { id: 17, name: "Fluorscent Highlighter", price: 700, image: "32.jpeg", size: "15 cm", desc: "Bright non-bleed aesthetic highlighter pens.", inStock: true },
+  { id: 100, name: "Glitter Highlighter (Pack of 4)", price: 1000, image: "gliter.jpg", size: "11.5 cm", desc: "Sparkly aesthetic glitter finish highlighters.", inStock: true },
+  { id: 18, name: "Acrylic square pen holder", price: 750, image: "36.jpeg", size: "10cm x 6.5cm", desc: "Clear heavy duty acrylic organizer for desk.", inStock: true },
+  { id: 20, name: "Square Sticky Notes (Pack of 3)", price: 500, image: "40.jpeg", size: "Standard", desc: "Pastel muted aesthetic note pads.", inStock: true },
+  { id: 21, name: "Motivational sticky notes", price: 220, image: "41.jpeg", size: "Standard", desc: "Daily goal tracking quote sticky pads.", inStock: true },
+  { id: 24, name: "Heart erasers (Pack of 2)", price: 350, image: "45.jpeg", size: "6cm x 2cm", desc: "Cute heart eraser set.", inStock: true },
+  { id: 25, name: "Pastel Sticky notes", price: 265, image: "46.jpeg", size: "Standard", desc: "Soft tone aesthetic sticky memo pads.", inStock: true },
+  { id: 26, name: "Tulip pen holder", price: 900, image: "48.jpeg", size: "14cm x 7cm", desc: "Aesthetic tulip design desk pen stand.", inStock: true },
+  { id: 27, name: "Sunflower pen", price: 160, image: "52.jpeg", size: "14.5 cm", desc: "Cute decorative sunflower gel writing pen.", inStock: true },
+  { id: 29, name: "A5 plain blue notebook", price: 520, image: "59.jpeg", size: "21cm x 15cm", desc: "Smooth unruled blue cover journal notebook.", inStock: true },
+  { id: 30, name: "Neon Highlighter", price: 70, image: "60.jpeg", size: "Standard", desc: "Bright neon quick dry marker.", inStock: true },
+  { id: 31, name: "Smiley Eraser (Pack of 4)", price: 50, image: "61.jpeg", size: "Mini", desc: "Fun yellow smiley soft erasers.", inStock: true },
+  { id: 32, name: "Fancy Note Book", price: 560, image: "62.jpeg", size: "Standard", desc: "Aesthetic hardbound planner notebook.", inStock: true },
+  { id: 33, name: "Plush Pouch", price: 400, image: "63.jpeg", size: "", desc: "Soft aesthetic plush zipper pencil case.", inStock: true },
+  { id: 34, name: "Plush Pouch", price: 400, image: "64.jpeg", size: "", desc: "Fluffy aesthetic storage pouch.", inStock: true },
+  { id: 35, name: "Pencil Surprise", price: 1200, image: "65.jpeg", size: "", desc: "Curated aesthetic pencil & stationery gift bag.", inStock: true }
+ 
+
+
+];
+
+let cart = [];
+
+function switchPage(pageId) {
+  document.querySelectorAll('.page-view').forEach(p => p.classList.remove('active-page'));
+  document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+  
+  document.getElementById(pageId).classList.add('active-page');
+  
+  if(pageId === 'homePage') document.getElementById('nav-home').classList.add('active');
+  if(pageId === 'aboutPage') document.getElementById('nav-about').classList.add('active');
+  if(pageId === 'contactPage') document.getElementById('nav-contact').classList.add('active');
+
+  document.getElementById('navLinks').classList.remove('active');
+  window.scrollTo({top: 0, behavior: 'smooth'});
+}
+
+document.getElementById('menuToggle').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('active');
+});
+
+function renderProducts() {
+  const grid = document.getElementById('productGrid');
+  grid.innerHTML = PRODUCTS.map(p => `
+    <div class="pcard">
+      <div class="pcard-img-wrap" onclick="openLightbox('${p.image}')">
+        <img src="${p.image}" alt="${p.name} - Aesthetic Stationery Pakistan" loading="lazy">
+      </div>
+      <div class="pcard-name">${p.name}</div>
+      <div class="pcard-desc">${p.desc}</div>
+      <div class="pcard-size">Size: ${p.size}</div>
+      <div class="pcard-price-row">
+        <span class="pcard-price">Rs. ${p.price}</span>
+        ${p.inStock 
+          ? `<button class="add-cart-btn" onclick="addToCart(${p.id})">+ Add</button>`
+          : `<button class="add-cart-btn out-of-stock" disabled>Out of Stock</button>`
+        }
+      </div>
+    </div>
+  `).join('');
+}
+
+function openLightbox(imgSrc) {
+  const lb = document.getElementById('lightbox');
+  document.getElementById('lightboxImg').src = imgSrc;
+  lb.classList.add('open');
+}
+
+document.getElementById('lightboxClose').addEventListener('click', () => {
+  document.getElementById('lightbox').classList.remove('open');
+});
+document.getElementById('lightbox').addEventListener('click', (e) => {
+  if(e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('open');
+});
+
+function addToCart(id) {
+  const item = PRODUCTS.find(p => p.id === id);
+  const existing = cart.find(i => i.id === id);
+  if(existing) {
+    existing.qty++;
+  } else {
+    cart.push({...item, qty: 1});
+  }
+  updateCartUI();
+  openCart();
+}
+
+function updateCartUI() {
+  const count = cart.reduce((sum, item) => sum + item.qty, 0);
+  const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+  const delivery = cart.length > 0 ? DELIVERY_CHARGES : 0;
+  const grandTotal = subtotal + delivery;
+  
+  document.getElementById('cartCount').textContent = count;
+  document.getElementById('cartSubtotal').textContent = `Rs. ${subtotal}`;
+  document.getElementById('cartDelivery').textContent = `Rs. ${delivery}`;
+  document.getElementById('cartTotal').textContent = `Rs. ${grandTotal}`;
+  
+  const minOrderNote = document.getElementById('minOrderNote');
+  if (cart.length > 0 && subtotal < MIN_ORDER_AMOUNT) {
+    minOrderNote.style.display = 'block';
+  } else {
+    minOrderNote.style.display = 'none';
+  }
+
+  const itemsContainer = document.getElementById('cartItems');
+  if(cart.length === 0) {
+    itemsContainer.innerHTML = '<p style="text-align:center;color:var(--mid-gray);margin-top:40px;">Your cart is empty.</p>';
+  } else {
+    itemsContainer.innerHTML = cart.map(item => `
+      <div class="cart-item">
+        <img src="${item.image}" alt="${item.name}" class="cart-item-img">
+        <div class="cart-item-info">
+          <div class="cart-item-name">${item.name}</div>
+          <div class="cart-item-price">Rs. ${item.price} x ${item.qty}</div>
+        </div>
+        <button onclick="removeFromCart(${item.id})" style="background:none;border:none;color:#e11d48;cursor:pointer;font-weight:600;">Remove</button>
+      </div>
+    `).join('');
+  }
+}
+
+function removeFromCart(id) {
+  cart = cart.filter(i => i.id !== id);
+  updateCartUI();
+}
+
+function openCart() {
+  document.getElementById('cartDrawer').classList.add('open');
+  document.getElementById('cartOverlay').classList.add('open');
+}
+
+function closeCart() {
+  document.getElementById('cartDrawer').classList.remove('open');
+  document.getElementById('cartOverlay').classList.remove('open');
+}
+
+document.getElementById('cartBtn').addEventListener('click', openCart);
+document.getElementById('cartClose').addEventListener('click', closeCart);
+document.getElementById('cartOverlay').addEventListener('click', closeCart);
+
+document.getElementById('checkoutBtn').addEventListener('click', () => {
+  if(cart.length === 0) {
+    alert("Your cart is empty!");
+    return;
+  }
+  
+  const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+  if(subtotal < MIN_ORDER_AMOUNT) {
+    alert(`Minimum order limit is Rs. ${MIN_ORDER_AMOUNT}. Please add more items!`);
+    return;
+  }
+  
+  closeCart();
+  document.getElementById('checkoutModal').classList.add('open');
+});
+
+document.getElementById('closeCheckout').addEventListener('click', () => {
+  document.getElementById('checkoutModal').classList.remove('open');
+});
+
+// SILENT SUBMISSION TO FORMSPREE WITHOUT LEAVING WEBSITE
+document.getElementById('orderForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  const btn = document.getElementById('submitOrderBtn');
+  btn.disabled = true;
+  btn.textContent = "Placing Order...";
+
+  const name = document.getElementById('custName').value.trim();
+  const phone = document.getElementById('custPhone').value.trim();
+  const city = document.getElementById('custCity').value.trim();
+  const address = document.getElementById('custAddress').value.trim();
+
+  let subtotal = 0;
+  let itemsList = cart.map((item, idx) => {
+    let itemTotal = item.price * item.qty;
+    subtotal += itemTotal;
+    return `${idx + 1}. ${item.name} x${item.qty} = Rs. ${itemTotal}`;
+  }).join("\n");
+
+  const grandTotal = subtotal + DELIVERY_CHARGES;
+
+  const orderData = {
+    "Customer Name": name,
+    "Phone Number": phone,
+    "City": city,
+    "Address": address,
+    "Ordered Items": itemsList,
+    "Subtotal": "Rs. " + subtotal,
+    "Delivery Charges": "Rs. " + DELIVERY_CHARGES,
+    "Grand Total": "Rs. " + grandTotal
+  };
+
+  fetch("https://formspree.io/f/mljejqre", {
+    method: "POST",
+    headers: { 
+      'Content-Type': 'application/json',
+      'Accept': 'application/json'
+    },
+    body: JSON.stringify(orderData)
+  }).then(response => {
+    if (response.ok) {
+      document.getElementById('modalContent').innerHTML = `
+        <div class="order-success-view">
+          <h4>Order Placed Successfully! 🎉</h4>
+          <p>Thank you <strong>${name}</strong> for shopping with <strong>The Paper Aesthetic</strong>. Your order details have been received and we will contact you on <strong>${phone}</strong> shortly!</p>
+        </div>
+      `;
+      cart = [];
+      updateCartUI();
+    } else {
+      alert("Something went wrong while placing your order. Please try again.");
+      btn.disabled = false;
+      btn.textContent = "Place Order";
+    }
+  }).catch(error => {
+    alert("Connection error. Please check your internet connection.");
+    btn.disabled = false;
+    btn.textContent = "Place Order";
+  });
+});
+
+renderProducts();
+</script>
+</body>
+</html>
